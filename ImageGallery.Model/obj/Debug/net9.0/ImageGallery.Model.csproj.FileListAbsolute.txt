@@ -1,0 +1,11 @@
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/bin/Debug/net9.0/ImageGallery.Model.deps.json
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/bin/Debug/net9.0/ImageGallery.Model.dll
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/bin/Debug/net9.0/ImageGallery.Model.pdb
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/obj/Debug/net9.0/ImageGallery.Model.GeneratedMSBuildEditorConfig.editorconfig
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/obj/Debug/net9.0/ImageGallery.Model.AssemblyInfoInputs.cache
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/obj/Debug/net9.0/ImageGallery.Model.AssemblyInfo.cs
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/obj/Debug/net9.0/ImageGallery.Model.csproj.CoreCompileInputs.cache
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/obj/Debug/net9.0/ImageGallery.Model.dll
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/obj/Debug/net9.0/refint/ImageGallery.Model.dll
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/obj/Debug/net9.0/ImageGallery.Model.pdb
+/Users/johan_charles/Downloads/asp-dot-net-core-6-securing-oauth-2-openid-connect/03/demos/start/ImageGallery.Model/obj/Debug/net9.0/ref/ImageGallery.Model.dll
